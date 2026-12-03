@@ -1,0 +1,1546 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0B0014">
+<meta name="description" content="Nexvora crea webs y software a medida para negocios. Pago único, sin mensualidad y entrega completa.">
+<title>Nexvora | Soluciones Tecnológicas</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg: #0B0014;
+  --purple: #7B2BFF;
+  --violet: #A855F7;
+  --pink: #FF2EA6;
+  --white: #FFFFFF;
+  --muted: #B9ADC7;
+  --panel: #160923;
+  --line: rgba(168,85,247,.22);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--bg);
+  color: var(--white);
+  font-family: "DM Sans", sans-serif;
+  overflow-x: hidden;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+  background:
+    radial-gradient(ellipse at 78% 12%, rgba(123,43,255,.18), transparent 32%),
+    radial-gradient(ellipse at 8% 55%, rgba(168,85,247,.10), transparent 30%),
+    linear-gradient(180deg,#0B0014,#0d0318 55%,#0B0014);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.container {
+  width: min(1160px, calc(100% - 44px));
+  margin: auto;
+}
+
+/* NAVBAR */
+
+.nav {
+  height: 82px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(255,255,255,.07);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  font: 700 24px "Space Grotesk";
+  letter-spacing: -1px;
+}
+
+.brand-mark {
+  width: 34px;
+  height: 34px;
+  border-radius: 11px;
+  background: linear-gradient(135deg,var(--purple),var(--pink));
+  display: grid;
+  place-items: center;
+  box-shadow: 0 0 25px #7b2bff66;
+  font-size: 19px;
+}
+
+.navlinks {
+  display: flex;
+  gap: 27px;
+  color: #d7cce2;
+  font-size: 13px;
+}
+
+.navlinks a:hover { color: white; }
+
+.nav-cta, .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 13px 20px;
+  border-radius: 12px;
+  background: linear-gradient(100deg,var(--purple),#963cff);
+  font-weight: 700;
+  font-size: 13px;
+  box-shadow: 0 8px 30px #7b2bff42;
+  transition: .2s;
+}
+
+.nav-cta:hover, .btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 34px #7b2bff70;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 670px;
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  align-items: center;
+  gap: 40px;
+  padding: 78px 0 88px;
+  position: relative;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  border: 1px solid var(--line);
+  border-radius: 30px;
+  padding: 8px 13px;
+  color: #d9c2ff;
+  font-size: 11px;
+  letter-spacing: 1.3px;
+  text-transform: uppercase;
+  background: #7b2bff12;
+}
+
+.dot {
+  width: 7px;
+  height: 7px;
+  background: var(--pink);
+  border-radius: 50%;
+  box-shadow: 0 0 12px var(--pink);
+}
+
+h1 {
+  font: 700 clamp(43px,5.8vw,72px)/1.04 "Space Grotesk";
+  letter-spacing: -3.8px;
+  margin: 23px 0;
+}
+
+.gradient {
+  background: linear-gradient(100deg,#fff 4%,#c9a3ff 45%,#ff65c1 95%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.hero p {
+  font-size: 17px;
+  line-height: 1.8;
+  color: #c6b8d2;
+  max-width: 590px;
+  margin-bottom: 12px;
+}
+
+.hero strong { color: white; }
+
+.hero-actions {
+  display: flex;
+  gap: 13px;
+  flex-wrap: wrap;
+  margin-top: 29px;
+}
+
+.btn.secondary {
+  background: transparent;
+  border: 1px solid #9b62e8;
+  color: #e8d8ff;
+  box-shadow: none;
+}
+
+.micro {
+  margin-top: 24px;
+  color: #9c8eaa;
+  font-size: 12px;
+}
+
+/* HERO VISUAL */
+
+.hero-visual {
+  position: relative;
+  min-height: 420px;
+  display: grid;
+  place-items: center;
+}
+
+.orb {
+  position: absolute;
+  width: 340px;
+  height: 340px;
+  border-radius: 50%;
+  background: radial-gradient(circle,rgba(123,43,255,.32),rgba(123,43,255,.04) 58%,transparent 70%);
+  filter: blur(10px);
+}
+
+.dashboard {
+  position: relative;
+  width: min(440px,100%);
+  border: 1px solid #a855f74d;
+  border-radius: 22px;
+  background: linear-gradient(145deg,#1e0d31ed,#10051ced);
+  padding: 20px;
+  box-shadow: 0 25px 90px #0009,0 0 65px #7b2bff2b;
+  transform: rotate(2deg);
+}
+
+.dash-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 17px;
+  border-bottom: 1px solid #ffffff13;
+}
+
+.mini-brand {
+  font: 700 15px "Space Grotesk";
+}
+
+.live {
+  font-size: 10px;
+  color: #d5b8ff;
+}
+
+.live::before {
+  content: "";
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  background: #65f2b0;
+  border-radius: 50%;
+  margin-right: 7px;
+}
+
+.dash-title {
+  font: 600 24px "Space Grotesk";
+  margin: 22px 0 5px;
+}
+
+.dash-sub {
+  font-size: 11px;
+  color: #aa9ab8;
+}
+
+.metric-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 21px;
+}
+
+.metric {
+  padding: 16px;
+  border-radius: 13px;
+  background: #ffffff08;
+  border: 1px solid #ffffff12;
+}
+
+.metric small {
+  color: #a99bb5;
+  font-size: 10px;
+}
+
+.metric b {
+  display: block;
+  font: 600 20px "Space Grotesk";
+  margin-top: 7px;
+}
+
+.bars {
+  height: 110px;
+  display: flex;
+  align-items: end;
+  gap: 9px;
+  padding: 12px 5px 0;
+}
+
+.bars i {
+  display: block;
+  flex: 1;
+  border-radius: 5px 5px 2px 2px;
+  background: linear-gradient(180deg,var(--pink),var(--purple));
+  box-shadow: 0 0 15px #7b2bff4d;
+}
+
+.float-tag {
+  position: absolute;
+  right: -5px;
+  bottom: 32px;
+  background: #1c0b2c;
+  border: 1px solid #a855f755;
+  padding: 13px 16px;
+  border-radius: 13px;
+  font-size: 11px;
+  box-shadow: 0 12px 35px #0008;
+}
+
+.float-tag b {
+  color: #d7aaff;
+  display: block;
+  font-size: 14px;
+  margin-bottom: 3px;
+}
+
+/* SECCIONES */
+
+section { padding: 95px 0; }
+
+.section-head {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 48px;
+}
+
+.kicker {
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #c38aff;
+  font-weight: 700;
+}
+
+.section-head h2 {
+  font: 700 clamp(32px,4vw,46px) "Space Grotesk";
+  letter-spacing: -1.8px;
+  margin: 13px 0;
+}
+
+.section-head p {
+  color: var(--muted);
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+/* SERVICIOS */
+
+.services {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 17px;
+}
+
+.service {
+  padding: 28px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: linear-gradient(145deg,#1b0c2a,#10051a);
+  transition: .25s;
+}
+
+.service:hover {
+  transform: translateY(-6px);
+  border-color: #a855f788;
+  box-shadow: 0 15px 40px #0005;
+}
+
+.service-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg,#7b2bff38,#ff2ea61c);
+  border: 1px solid #a855f74d;
+  font-size: 22px;
+  margin-bottom: 23px;
+}
+
+.service h3 {
+  font: 600 20px "Space Grotesk";
+  margin-bottom: 10px;
+}
+
+.service p {
+  font-size: 13px;
+  line-height: 1.7;
+  color: #b7a9c3;
+}
+
+.service ul {
+  padding: 0;
+  margin: 18px 0 0;
+  list-style: none;
+  color: #e2d8ea;
+  font-size: 12px;
+  line-height: 2;
+}
+
+.service li::before {
+  content: "✦";
+  color: var(--pink);
+  margin-right: 9px;
+}
+
+/* PORTAFOLIO */
+
+.portfolio {
+  background: linear-gradient(180deg,transparent,#16092370,transparent);
+}
+
+.projects {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 18px;
+}
+
+.project {
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  overflow: hidden;
+  background: #160923;
+  transition: .25s;
+}
+
+.project:hover {
+  transform: translateY(-5px);
+  border-color: #a855f788;
+}
+
+.project-shot {
+  height: 220px;
+  background: #10051b;
+  position: relative;
+  overflow: hidden;
+  padding: 15px;
+}
+
+.browser {
+  height: 100%;
+  border-radius: 10px;
+  background: #f7f4fa;
+  color: #241632;
+  overflow: hidden;
+  box-shadow: 0 8px 30px #0008;
+}
+
+.browser-bar {
+  height: 20px;
+  background: #e9e1f0;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 0 9px;
+}
+
+.browser-bar i {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #b7a8c3;
+}
+
+.site-preview {
+  height: calc(100% - 20px);
+  padding: 18px 16px;
+  position: relative;
+}
+
+.preview-brand {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.preview-title {
+  font: 700 20px/1.1 "Space Grotesk";
+  margin: 22px 0 8px;
+  max-width: 180px;
+}
+
+.preview-copy {
+  font-size: 8px;
+  line-height: 1.5;
+  max-width: 175px;
+  color: #675d70;
+}
+
+.preview-pill {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 7px 10px;
+  border-radius: 5px;
+  background: #7b2bff;
+  color: white;
+  font-size: 7px;
+}
+
+.preview-shape {
+  position: absolute;
+  right: 15px;
+  bottom: 15px;
+  width: 90px;
+  height: 120px;
+  border-radius: 50px 50px 8px 8px;
+  background: linear-gradient(140deg,#e6b9ce,#9a6b9d);
+  box-shadow: 0 0 25px #a855f755;
+}
+
+.project:nth-child(2) .site-preview {
+  background: #0f1727;
+  color: white;
+}
+
+.project:nth-child(2) .preview-copy { color: #b7c2d6; }
+
+.project:nth-child(2) .preview-shape {
+  background: linear-gradient(140deg,#7b2bff,#22c4cf);
+  border-radius: 12px;
+  width: 110px;
+  height: 85px;
+}
+
+.project:nth-child(3) .site-preview { background: #f5f0e9; }
+
+.project:nth-child(3) .preview-shape {
+  background: linear-gradient(140deg,#c8aa87,#69513d);
+  border-radius: 8px;
+  width: 100px;
+  height: 100px;
+}
+
+.project-info { padding: 21px; }
+
+.project-info h3 {
+  font: 600 19px "Space Grotesk";
+  margin-bottom: 7px;
+}
+
+.project-info p {
+  font-size: 12px;
+  line-height: 1.7;
+  color: #b6a9c1;
+  min-height: 60px;
+}
+
+.project-link {
+  font-size: 12px;
+  color: #d4aaff;
+  font-weight: 700;
+}
+
+.project-link span {
+  color: var(--pink);
+  margin-left: 6px;
+}
+
+/* PROCESO */
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 16px;
+  counter-reset: step;
+}
+
+.step {
+  padding: 25px;
+  border-radius: 16px;
+  background: #160923a8;
+  border: 1px solid var(--line);
+  counter-increment: step;
+}
+
+.step::before {
+  content: "0" counter(step);
+  display: block;
+  font: 700 30px "Space Grotesk";
+  color: #a855f7;
+  margin-bottom: 24px;
+}
+
+.step h3 {
+  font: 600 18px "Space Grotesk";
+  margin-bottom: 8px;
+}
+
+.step p {
+  font-size: 13px;
+  line-height: 1.7;
+  color: #b7a9c3;
+}
+
+/* POR QUÉ NEXVORA */
+
+.why {
+  border: 1px solid #a855f744;
+  border-radius: 24px;
+  padding: 48px;
+  background: radial-gradient(ellipse at 90% 0%,#7b2bff25,transparent 45%),#160923;
+}
+
+.why-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  align-items: center;
+}
+
+.why h2 {
+  font: 700 38px "Space Grotesk";
+  letter-spacing: -1.5px;
+  margin: 12px 0;
+}
+
+.why p {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #bfb1ca;
+}
+
+.promise-list {
+  display: grid;
+  gap: 13px;
+}
+
+.promise {
+  display: flex;
+  gap: 13px;
+  align-items: center;
+  padding: 15px;
+  border-radius: 12px;
+  background: #ffffff08;
+  border: 1px solid #ffffff12;
+  font-size: 13px;
+}
+
+.check {
+  width: 25px;
+  height: 25px;
+  flex: 0 0 25px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #7b2bff30;
+  color: #d6b4ff;
+}
+
+/* TESTIMONIOS */
+
+.testimonials {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 16px;
+}
+
+.quote {
+  padding: 24px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: #160923;
+}
+
+.stars {
+  color: #ff6bbd;
+  letter-spacing: 3px;
+  font-size: 13px;
+}
+
+.quote p {
+  font-size: 13px;
+  line-height: 1.8;
+  color: #d3c7dc;
+  margin: 17px 0 20px;
+}
+
+.client {
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.client small {
+  display: block;
+  color: #9688a3;
+  font-weight: 400;
+  margin-top: 4px;
+}
+
+/* FAQ */
+
+.faq {
+  max-width: 790px;
+  margin: auto;
+}
+
+.faq details {
+  padding: 20px 0;
+  border-bottom: 1px solid #ffffff17;
+}
+
+.faq summary {
+  cursor: pointer;
+  font: 600 16px "Space Grotesk";
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.faq summary::after {
+  content: "+";
+  color: #d39aff;
+  font-size: 22px;
+}
+
+.faq details[open] summary::after { content: "−"; }
+
+.faq details p {
+  color: #b9adc7;
+  font-size: 13px;
+  line-height: 1.8;
+  margin: 14px 30px 0 0;
+}
+
+/* CONTACTO */
+
+.contact { padding: 75px 0 85px; }
+
+.contact-card {
+  text-align: center;
+  padding: 66px 25px;
+  border-radius: 26px;
+  border: 1px solid #a855f755;
+  background: radial-gradient(ellipse at 50% 0%,#7b2bff35,transparent 55%),linear-gradient(145deg,#1c0b2e,#10051a);
+  box-shadow: 0 20px 80px #0005;
+}
+
+.contact-card h2 {
+  font: 700 clamp(32px,4vw,48px) "Space Grotesk";
+  letter-spacing: -1.8px;
+  margin: 14px 0;
+}
+
+.contact-card p {
+  color: #c2b4ce;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.contact-links {
+  display: flex;
+  justify-content: center;
+  gap: 22px;
+  flex-wrap: wrap;
+  margin-top: 25px;
+  font-size: 13px;
+  color: #dfcaff;
+}
+
+/* FOOTER */
+
+footer {
+  border-top: 1px solid #ffffff12;
+  padding: 27px 0;
+  color: #93869e;
+  font-size: 11px;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: center;
+}
+
+.footer-brand {
+  font: 700 17px "Space Grotesk";
+  color: white;
+}
+
+/* WHATSAPP FLOTANTE */
+
+.whatsapp-float {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 999;
+  width: 58px;
+  height: 58px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #25D366;
+  color: white;
+  font-size: 27px;
+  box-shadow: 0 5px 25px #25d36666;
+  transition: .2s;
+}
+
+.whatsapp-float:hover {
+  transform: scale(1.1);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:850px) {
+  .navlinks { display: none; }
+  .hero {
+    grid-template-columns: 1fr;
+    padding-top: 65px;
+  }
+  .hero-visual { min-height: 350px; }
+  .services,.projects,.testimonials {
+    grid-template-columns: 1fr 1fr;
+  }
+  .why-grid { grid-template-columns: 1fr; }
+}
+
+@media(max-width:560px) {
+  .container { width: min(100% - 32px,1160px); }
+  .nav { height: 70px; }
+  .nav-cta { padding: 11px 13px; font-size: 11px; }
+  .brand { font-size: 21px; }
+  .hero { padding: 55px 0 65px; gap: 20px; }
+  .hero h1 { letter-spacing: -2.5px; }
+  .hero p { font-size: 15px; }
+  .hero-visual { min-height: 300px; }
+  .dashboard { padding: 15px; }
+  .orb { width: 270px; height: 270px; }
+  .float-tag { right: -3px; bottom: 15px; }
+  .section-head { margin-bottom: 30px; }
+  section { padding: 70px 0; }
+  .services,.projects,.steps,.testimonials {
+    grid-template-columns: 1fr;
+  }
+  .service { padding: 23px; }
+  .project-shot { height: 230px; }
+  .project-info p { min-height: 0; }
+  .why { padding: 28px 22px; }
+  .why h2 { font-size: 31px; }
+  .contact-card { padding: 50px 20px; }
+  .footer-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<header class="container nav">
+  <a class="brand" href="#inicio">
+    <span class="brand-mark">N</span>
+    nexvora<span style="color:#b783ff">.</span>
+  </a>
+
+  <nav class="navlinks">
+    <a href="#servicios">Servicios</a>
+    <a href="#portafolio">Portafolio</a>
+    <a href="#proceso">Cómo trabajo</a>
+    <a href="#faq">Preguntas</a>
+  </nav>
+
+  <a class="nav-cta wa-link" href="#">Hablemos por WhatsApp ↗</a>
+</header>
+
+<main>
+
+<!-- 1. INICIO -->
+
+<section class="container hero" id="inicio">
+
+  <div>
+    <span class="eyebrow">
+      <span class="dot"></span>
+      Soluciones tecnológicas para negocios
+    </span>
+
+    <h1>
+      Nexvora — Creo webs y
+      <span class="gradient">software que venden por ti.</span>
+    </h1>
+
+    <p>
+      <strong>Pago único. Sin mensualidad.</strong>
+      Entrega completa: tu negocio y tu web,
+      100% tuyos desde el primer día.
+    </p>
+
+    <p style="font-size:14px">
+      Webs a la medida listas en 7 días.
+      Alquileres, tiendas, salones y servicios.
+      100% online.
+    </p>
+
+    <div class="hero-actions">
+      <a class="btn wa-link" href="#">
+        Quiero mi web / software ↗
+      </a>
+
+      <a class="btn secondary" href="#portafolio">
+        Ver proyectos ↓
+      </a>
+    </div>
+
+    <div class="micro">
+      ✦ Soluciones a medida
+      &nbsp; ✦ Entrega clara
+      &nbsp; ✦ Sin cargos sorpresa
+    </div>
+  </div>
+
+  <div class="hero-visual">
+    <div class="orb"></div>
+
+    <div class="dashboard">
+      <div class="dash-top">
+        <span class="mini-brand">NEXVORA / DIGITAL</span>
+        <span class="live">ONLINE</span>
+      </div>
+
+      <div class="dash-title">
+        Tu negocio, en otra dimensión.
+      </div>
+
+      <div class="dash-sub">
+        Experiencias digitales diseñadas para crecer.
+      </div>
+
+      <div class="metric-grid">
+        <div class="metric">
+          <small>DESARROLLO WEB</small>
+          <b>A tu medida</b>
+        </div>
+
+        <div class="metric">
+          <small>SOFTWARE</small>
+          <b>Más eficiente</b>
+        </div>
+      </div>
+
+      <div class="bars">
+        <i style="height:35%"></i>
+        <i style="height:52%"></i>
+        <i style="height:43%"></i>
+        <i style="height:72%"></i>
+        <i style="height:62%"></i>
+        <i style="height:92%"></i>
+        <i style="height:78%"></i>
+      </div>
+    </div>
+
+    <div class="float-tag">
+      <b>100% tuyo</b>
+      Una inversión. Tu plataforma.
+    </div>
+  </div>
+
+</section>
+
+<!-- 2. SERVICIOS -->
+
+<section class="container" id="servicios">
+
+  <div class="section-head">
+    <span class="kicker">Lo que hacemos</span>
+
+    <h2>
+      Tecnología que impulsa
+      <span class="gradient">tu negocio.</span>
+    </h2>
+
+    <p>
+      Soluciones digitales pensadas para ayudarte
+      a presentar, organizar y hacer crecer tu negocio.
+    </p>
+  </div>
+
+  <div class="services">
+
+    <article class="service">
+      <div class="service-icon">⌘</div>
+
+      <h3>Desarrollo Web</h3>
+
+      <p>
+        Una presencia digital profesional que explica
+        lo que haces y convierte visitas en oportunidades.
+      </p>
+
+      <ul>
+        <li>Landing page tipo catálogo</li>
+        <li>Página web para negocios</li>
+        <li>Diseño adaptable a móviles</li>
+      </ul>
+    </article>
+
+    <article class="service">
+      <div class="service-icon">✳</div>
+
+      <h3>Desarrollo de Software</h3>
+
+      <p>
+        Herramientas creadas alrededor de tus procesos
+        para trabajar con más orden y eficiencia.
+      </p>
+
+      <ul>
+        <li>Sistemas a medida</li>
+        <li>Automatizaciones para negocios</li>
+        <li>Flujos de trabajo digitales</li>
+      </ul>
+    </article>
+
+    <article class="service">
+      <div class="service-icon">◉</div>
+
+      <h3>Pack Visibilidad</h3>
+
+      <p>
+        Prepara los canales esenciales para que tus
+        clientes te encuentren y puedan contactarte.
+      </p>
+
+      <ul>
+        <li>Google Business</li>
+        <li>Código QR para tu negocio</li>
+        <li>Instagram listo para vender</li>
+      </ul>
+    </article>
+
+  </div>
+</section>
+
+<!-- 3. PORTAFOLIO -->
+
+<section class="portfolio" id="portafolio">
+
+<div class="container">
+
+  <div class="section-head">
+    <span class="kicker">Trabajo real · Proyectos</span>
+
+    <h2>
+      Ideas que ya están
+      <span class="gradient">en línea.</span>
+    </h2>
+
+    <p>
+      Una muestra de experiencias digitales desarrolladas
+      para negocios reales.
+    </p>
+  </div>
+
+  <div class="projects">
+
+    <!-- PROYECTO 1 -->
+
+    <article class="project">
+
+      <div class="project-shot">
+        <div class="browser">
+          <div class="browser-bar">
+            <i></i><i></i><i></i>
+          </div>
+
+          <div class="site-preview">
+            <div class="preview-brand">LIZZ ANGELS</div>
+
+            <div class="preview-title">
+              Belleza con estilo propio.
+            </div>
+
+            <div class="preview-copy">
+              Descubre nuestros servicios y encuentra
+              todo lo que necesitas en un solo lugar.
+            </div>
+
+            <span class="preview-pill">CONTACTAR</span>
+
+            <div class="preview-shape"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-info">
+        <h3>Lizz Angels</h3>
+
+        <p>
+          Landing page tipo catálogo para salón de belleza,
+          con toda la información en una sola vista
+          y contacto directo por WhatsApp.
+        </p>
+
+        <a class="project-link"
+           href="https://lizzangels.onrender.com"
+           target="_blank"
+           rel="noopener">
+          Ver proyecto <span>↗</span>
+        </a>
+      </div>
+
+    </article>
+
+    <!-- PROYECTO 2 -->
+
+    <article class="project">
+
+      <div class="project-shot">
+        <div class="browser">
+          <div class="browser-bar">
+            <i></i><i></i><i></i>
+          </div>
+
+          <div class="site-preview">
+            <div class="preview-brand">YDROD</div>
+
+            <div class="preview-title">
+              Tu negocio. Sin límites.
+            </div>
+
+            <div class="preview-copy">
+              Una experiencia digital clara,
+              moderna y diseñada para convertir.
+            </div>
+
+            <span class="preview-pill">DESCUBRIR</span>
+
+            <div class="preview-shape"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-info">
+        <h3>Ydrod</h3>
+
+        <p>
+          Página web para negocio, con diseño moderno
+          y rápido para presentar la oferta y vender online.
+        </p>
+
+        <a class="project-link"
+           href="https://ydrod.com"
+           target="_blank"
+           rel="noopener">
+          Ver proyecto <span>↗</span>
+        </a>
+      </div>
+
+    </article>
+
+    <!-- PROYECTO 3 -->
+
+    <article class="project">
+
+      <div class="project-shot">
+        <div class="browser">
+          <div class="browser-bar">
+            <i></i><i></i><i></i>
+          </div>
+
+          <div class="site-preview">
+            <div class="preview-brand">ANCA PERMODA</div>
+
+            <div class="preview-title">
+              Descubre nuevas opciones.
+            </div>
+
+            <div class="preview-copy">
+              Explora una selección organizada de productos
+              y encuentra lo que buscas.
+            </div>
+
+            <span class="preview-pill">EXPLORAR</span>
+
+            <div class="preview-shape"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-info">
+        <h3>Anca Permoda</h3>
+
+        <p>
+          Tienda y catálogo de moda para mostrar productos
+          y facilitar las ventas por WhatsApp.
+        </p>
+
+        <a class="project-link"
+           href="https://ancapermoda.com"
+           target="_blank"
+           rel="noopener">
+          Ver proyecto <span>↗</span>
+        </a>
+      </div>
+
+    </article>
+
+  </div>
+</div>
+</section>
+
+<!-- 4. CÓMO TRABAJO -->
+
+<section class="container" id="proceso">
+
+  <div class="section-head">
+    <span class="kicker">Un proceso sencillo</span>
+
+    <h2>
+      De tu idea a
+      <span class="gradient">estar en línea.</span>
+    </h2>
+
+    <p>
+      Trabajamos contigo en cada etapa,
+      con comunicación clara y sin complicaciones.
+    </p>
+  </div>
+
+  <div class="steps">
+
+    <article class="step">
+      <h3>Me cuentas tu idea</h3>
+
+      <p>
+        Hablamos de tu negocio, tus objetivos
+        y lo que necesitas resolver.
+      </p>
+    </article>
+
+    <article class="step">
+      <h3>Te muestro el diseño</h3>
+
+      <p>
+        Preparamos una propuesta visual para que
+        conozcas cómo se verá tu proyecto.
+      </p>
+    </article>
+
+    <article class="step">
+      <h3>Te entrego todo listo y tuyo</h3>
+
+      <p>
+        Revisamos los detalles y recibes tu proyecto
+        terminado, con sus accesos y archivos acordados.
+      </p>
+    </article>
+
+  </div>
+</section>
+
+<!-- 5. POR QUÉ CONMIGO -->
+
+<section class="container">
+
+  <div class="why-grid why">
+
+    <div>
+      <span class="kicker">
+        Una forma más clara de trabajar
+      </span>
+
+      <h2>
+        Tu proyecto es tuyo.
+        <span class="gradient">Sin vueltas.</span>
+      </h2>
+
+      <p>
+        Creemos que invertir en tecnología debe ser
+        sencillo y transparente. Sabes qué estás pagando
+        y qué recibes desde el principio.
+      </p>
+    </div>
+
+    <div class="promise-list">
+
+      <div class="promise">
+        <span class="check">✓</span>
+        <span>
+          <b>NO</b> cobramos mensualidad por el desarrollo.
+        </span>
+      </div>
+
+      <div class="promise">
+        <span class="check">✓</span>
+        <span>
+          <b>NO</b> hay una liberación pendiente después.
+        </span>
+      </div>
+
+      <div class="promise">
+        <span class="check">✓</span>
+        <span>
+          <b>NO</b> hay pagos escondidos.
+        </span>
+      </div>
+
+      <div class="promise">
+        <span class="check">✓</span>
+        <span>
+          Pagas una sola vez y recibes tu proyecto
+          según lo acordado.
+        </span>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- 6. TESTIMONIOS -->
+
+<section class="container">
+
+  <div class="section-head">
+    <span class="kicker">Experiencias de clientes</span>
+
+    <h2>
+      Lo que dicen de
+      <span class="gradient">trabajar con Nexvora.</span>
+    </h2>
+
+    <p>
+      Opiniones de clientes sobre sus proyectos digitales.
+    </p>
+  </div>
+
+  <div class="testimonials">
+
+    <article class="quote">
+      <div class="stars">★★★★★</div>
+
+      <p>
+        “Aquí puedes incorporar el comentario real
+        de un cliente sobre su experiencia con Nexvora.”
+      </p>
+
+      <div class="client">
+        Cliente 01
+        <small>Proyecto web</small>
+      </div>
+    </article>
+
+    <article class="quote">
+      <div class="stars">★★★★★</div>
+
+      <p>
+        “Aquí puedes añadir una opinión auténtica
+        sobre la comunicación, el proceso y la entrega.”
+      </p>
+
+      <div class="client">
+        Cliente 02
+        <small>Proyecto digital</small>
+      </div>
+    </article>
+
+    <article class="quote">
+      <div class="stars">★★★★★</div>
+
+      <p>
+        “Aquí puedes compartir la experiencia de otro
+        cliente y cómo su web ayuda a su negocio.”
+      </p>
+
+      <div class="client">
+        Cliente 03
+        <small>Desarrollo a medida</small>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- 7. PREGUNTAS FRECUENTES -->
+
+<section class="container" id="faq">
+
+  <div class="section-head">
+    <span class="kicker">Resolvemos tus dudas</span>
+
+    <h2>
+      Preguntas
+      <span class="gradient">frecuentes.</span>
+    </h2>
+  </div>
+
+  <div class="faq">
+
+    <details>
+      <summary>¿Tengo que pagar mensual?</summary>
+
+      <p>
+        No. El desarrollo se paga una sola vez.
+        Si en el futuro necesitas servicios adicionales
+        como alojamiento, dominio o mantenimiento,
+        se conversan y cotizan por separado antes de contratarlos.
+      </p>
+    </details>
+
+    <details>
+      <summary>¿La web es mía?</summary>
+
+      <p>
+        Sí. Recibes tu proyecto y los accesos acordados
+        al completar la entrega y el pago.
+        Tu negocio no queda sujeto a una cuota mensual
+        de liberación.
+      </p>
+    </details>
+
+    <details>
+      <summary>¿Qué necesito para empezar?</summary>
+
+      <p>
+        Cuéntanos qué hace tu negocio, qué quieres lograr
+        y qué información ya tienes: logo, textos,
+        fotos, servicios o productos.
+        Si todavía no tienes todo, podemos orientarte.
+      </p>
+    </details>
+
+  </div>
+</section>
+
+<!-- 8. CONTACTO -->
+
+<section class="container contact" id="contacto">
+
+  <div class="contact-card">
+
+    <span class="kicker">
+      Tu próximo paso empieza aquí
+    </span>
+
+    <h2>
+      Hagamos que tu idea
+      <span class="gradient">se convierta en realidad.</span>
+    </h2>
+
+    <p>
+      Cuéntanos qué necesitas.
+      Diseñamos una solución digital pensada para tu negocio.
+    </p>
+
+    <a class="btn wa-link"
+       href="#"
+       style="margin-top:13px;padding:16px 25px">
+      Hablar con Nexvora por WhatsApp ↗
+    </a>
+
+    <div class="contact-links">
+
+      <a href="https://www.instagram.com/nexvora.digital1/"
+         target="_blank"
+         rel="noopener">
+        Instagram · @nexvora.digital1
+      </a>
+
+      <a href="https://www.google.com/search?q=Nexvora+Soluciones+Tecnol%C3%B3gicas"
+         target="_blank"
+         rel="noopener">
+        Google Business ↗
+      </a>
+
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+  <div class="container footer-inner">
+
+    <div class="footer-brand">
+      NEXVORA<span style="color:#A855F7">.</span>
+    </div>
+
+    <div>
+      Soluciones tecnológicas · Desarrollo web & software
+    </div>
+
+    <div>
+      © <span id="year"></span> Nexvora. Todos los derechos reservados.
+    </div>
+
+  </div>
+</footer>
+
+<!-- WHATSAPP FLOTANTE -->
+
+<a class="whatsapp-float wa-link"
+   href="#"
+   target="_blank"
+   rel="noopener"
+   aria-label="Contactar Nexvora por WhatsApp">
+  ☎
+</a>
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+// WHATSAPP OFICIAL DE NEXVORA
+// República Dominicana: +1 849-912-9851
+
+const WHATSAPP_NUMBER = "18499129851";
+
+const MESSAGE = "Hola Nexvora, quiero mi web / software";
+
+const WHATSAPP_URL =
+  "https://wa.me/" +
+  WHATSAPP_NUMBER +
+  "?text=" +
+  encodeURIComponent(MESSAGE);
+
+// Conectar todos los botones de WhatsApp
+
+document.querySelectorAll(".wa-link").forEach(link => {
+  link.href = WHATSAPP_URL;
+});
+
+// Año automático del footer
+
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+
+</script>
+
+</body>
+</html>
